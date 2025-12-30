@@ -1,0 +1,52 @@
+body {
+  @apply bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 
+         text-slate-100 min-h-screen antialiased;
+}
+
+.app-container {
+  @apply min-h-screen flex flex-col items-center px-4;
+}
+
+.card {
+  @apply w-full max-w-md rounded-2xl
+         bg-slate-900/70 backdrop-blur-md
+         border border-slate-800
+         shadow-xl
+         p-6 flex flex-col gap-4;
+}
+
+.title {
+  @apply text-2xl font-semibold text-center text-slate-100;
+}
+
+.subtitle {
+  @apply text-sm text-slate-400 text-center;
+}
+
+.inputText {
+  @apply w-full px-4 py-2 rounded-lg
+         bg-slate-800 border border-slate-700
+         text-slate-100 placeholder-slate-500
+         focus:outline-none focus:ring-2
+         focus:ring-indigo-500 focus:border-indigo-500
+         transition;
+}
+
+.btn {
+  @apply w-full py-2 rounded-lg font-medium
+         bg-indigo-600 hover:bg-indigo-500
+         active:bg-indigo-700
+         transition duration-200
+         shadow-md;
+}
+
+.wallet-adapter-button {
+  @apply !bg-slate-800 !text-slate-100
+         !border !border-slate-700
+         hover:!bg-slate-700
+         !rounded-lg;
+}
+
+.info-text {
+  @apply text-xs text-slate-400 break-all text-center;
+}
